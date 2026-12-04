@@ -1,5 +1,12 @@
 # Release notes
 
+## 1.0.1 — 4 December 2026
+
+- Fixed the Mac sidebar width at startup and after disconnecting. HDR and timer controls appear once the camera reports their settings.
+- Downloads validate panorama filenames. Media requests and redirects stay on the configured camera.
+- Preview rendering checks image dimensions and calibration data. Transfers and decoding now enforce size limits.
+- Added an HTTPS connection option for compatible equipment. Original Panono cameras use their own Wi-Fi and the existing local connection.
+
 ## 1.0.0 — 10 September 2026
 
 - First public release of Panono Rescue by ilmojensankari.

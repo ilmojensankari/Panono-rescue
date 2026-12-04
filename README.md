@@ -45,6 +45,8 @@ archives contain the documentation and artwork, not the application.
 
 ## Getting started
 
+The original Panono connection is unencrypted. Join the camera’s own Wi-Fi before using the camera controls or downloading photos.
+
 ### iPhone and iPad
 
 1. Turn on the camera and join its Wi-Fi network in iOS or iPadOS **Settings**.
@@ -63,6 +65,8 @@ Panono Stitcher is available for Mac; there is no iOS version.
 2. Open Panono Rescue and select **Connect camera**.
 3. Choose a download folder before saving files.
 4. Use **Shooting settings** and **Time & location** to prepare new captures.
+
+In Mac version 1.0.1, the gear beside the connection status lets you change the camera address. If your setup supports encrypted camera control and file transfers, enter its HTTPS address there.
 
 Location tagging starts off each time you open the app. Device location requires
 permission and a recent location fix. Manual coordinates are available if
