@@ -14,7 +14,7 @@ those files into spherical panoramas on your Mac.
 
 ### iPhone and iPad — public beta
 
-[Join the Panono Rescue beta on TestFlight](https://testflight.apple.com/join/M8fmXjeq).
+[Install Panono Rescue 0.1.0 (build 6) with TestFlight](https://testflight.apple.com/join/M8fmXjeq).
 Requires **iOS 17 or iPadOS 17 or later** and a Panono camera for camera controls
 and downloads.
 
@@ -24,10 +24,10 @@ You can send feedback through TestFlight.
 
 ### Mac
 
-Download the Universal DMG from [Releases](https://github.com/ilmojensankari/Panono-rescue/releases),
-open it, and drag **Panono Rescue** to **Applications**. A ZIP download is also
-provided. Both formats support Apple Silicon and Intel Macs running
-**macOS 14 Sonoma or later**. See each release's notes for its testing details.
+[Download Panono Rescue 1.0.1 for Mac (DMG)](https://github.com/ilmojensankari/Panono-rescue/releases/download/v1.0.1/Panono-Rescue-1.0.1-universal.dmg).
+Open the DMG and drag **Panono Rescue** to **Applications**. Both Apple Silicon
+and Intel Macs running **macOS 14 Sonoma or later** are supported.
+The [1.0.1 release page](https://github.com/ilmojensankari/Panono-rescue/releases/tag/v1.0.1) also has a ZIP download and release notes.
 
 This is the download and documentation repository for a closed-source app.
 Choose the DMG or app ZIP under **Assets**. GitHub's automatic **Source code**
