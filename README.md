@@ -6,7 +6,7 @@
 
 Use your Mac, iPhone, or iPad to take photos with your Panono camera, preview
 panoramas and download the original UPF files. For a full-resolution panorama,
-open the UPF in [Panono Stitcher for Mac](https://github.com/ilmojensankari/Panono-stitcher).
+open the UPF in [Panono Stitcher 1.0.7 for Mac](https://github.com/ilmojensankari/Panono-stitcher/releases/tag/v1.0.7).
 
 ## Download and install
 
