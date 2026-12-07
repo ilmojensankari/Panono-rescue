@@ -18,12 +18,12 @@ then accept the invitation and tap **Install**. Requires **iOS 17 or iPadOS 17 o
 
 ### Mac
 
-[Download Panono Rescue 1.0.1 for Mac (DMG)](https://github.com/ilmojensankari/Panono-rescue/releases/download/v1.0.1/Panono-Rescue-1.0.1-universal.dmg).
+[Download Panono Rescue 1.0.2 for Mac (DMG)](https://github.com/ilmojensankari/Panono-rescue/releases/download/v1.0.2/Panono-Rescue-1.0.2-universal.dmg).
 Open the DMG and drag **Panono Rescue** to **Applications**. Requires
 **macOS 14 Sonoma or later** on Apple silicon or Intel. The app and DMG are
 signed with Developer ID and notarized by Apple.
 
-The [1.0.1 release page](https://github.com/ilmojensankari/Panono-rescue/releases/tag/v1.0.1)
+The [1.0.2 release page](https://github.com/ilmojensankari/Panono-rescue/releases/tag/v1.0.2)
 also has the app ZIP and release notes. GitHub’s **Source code** archives
 contain this closed-source app’s documentation and artwork.
 
@@ -52,6 +52,8 @@ unencrypted connection.
 1. Select **Connect camera**. Choose a download folder before saving UPF files.
 2. Use **Shooting settings** to adjust the camera and **Time & location** to
    set the clock or tag new photos.
+3. For a throw, **Prepare for Throw** sets auto exposure, SDR and the shutter
+   timer to Off. You can restore your previous settings afterward.
 
 If your equipment supports HTTPS, use the gear beside the connection status
 to enter its camera address before connecting.

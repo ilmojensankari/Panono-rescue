@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.0.2 — 7 December 2026
+
+- Prepare for Throw sets auto exposure, SDR and the shutter timer to Off. You can restore your previous settings afterward.
+- Panoramas are sorted newest first. After a deletion, the app checks that the panorama was removed from the camera.
+
 ## 1.0.1 — 4 December 2026
 
 - Fixed the sidebar width when opening the app or disconnecting the camera.
