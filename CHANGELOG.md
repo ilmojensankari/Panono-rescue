@@ -1,5 +1,9 @@
 # Release notes
 
+## iOS 0.1.0 (build 11) — 7 December 2026
+
+- Added Prepare for Throw, newest-first browsing and a camera battery indicator. You can delete camera originals and downloaded copies separately.
+
 ## 1.0.2 — 7 December 2026
 
 - Prepare for Throw sets auto exposure, SDR and the shutter timer to Off. You can restore your previous settings afterward.

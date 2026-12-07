@@ -12,7 +12,7 @@ open the UPF in [Panono Stitcher for Mac](https://github.com/ilmojensankari/Pano
 
 ### iPhone and iPad — public beta
 
-[Install Panono Rescue 0.1.0 (build 6) with TestFlight](https://testflight.apple.com/join/M8fmXjeq).
+[Install Panono Rescue 0.1.0 (build 11) with TestFlight](https://testflight.apple.com/join/M8fmXjeq).
 Open the invitation on your iPhone or iPad, install **TestFlight** if prompted,
 then accept the invitation and tap **Install**. Requires **iOS 17 or iPadOS 17 or later**.
 
@@ -33,7 +33,8 @@ contain this closed-source app’s documentation and artwork.
 - Adjust exposure mode, ISO, shutter speed and white balance.
 - Sync the camera clock with your device. Location tagging is off by default.
   To tag new photos, allow access to your device’s location or enter coordinates manually.
-- On Mac, delete selected files from the camera after confirmation.
+- **Prepare for Throw** sets auto exposure, SDR and the shutter timer to Off. You can restore your previous settings afterward.
+- Browse panoramas newest first. You can delete originals from the camera on Mac, iPhone and iPad. On iPhone and iPad, you can also delete a downloaded copy.
 
 ## Getting started
 
@@ -43,7 +44,7 @@ unencrypted connection.
 ### iPhone and iPad
 
 1. Open Panono Rescue, tap **Connect to camera** and allow local network access.
-2. Use **Camera** to take photos and **Library** to preview or download them.
+2. Use **Camera** to check the camera battery and take photos. Open **Library** to preview or download panoramas.
 3. In **Library → Downloaded**, tap **Share original** to send a UPF to your
    Mac or choose **Save to Files**.
 
@@ -52,8 +53,6 @@ unencrypted connection.
 1. Select **Connect camera**. Choose a download folder before saving UPF files.
 2. Use **Shooting settings** to adjust the camera and **Time & location** to
    set the clock or tag new photos.
-3. For a throw, **Prepare for Throw** sets auto exposure, SDR and the shutter
-   timer to Off. You can restore your previous settings afterward.
 
 If your equipment supports HTTPS, use the gear beside the connection status
 to enter its camera address before connecting.
